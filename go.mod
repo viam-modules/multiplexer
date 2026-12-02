@@ -2,7 +2,7 @@ module multiplexer
 
 go 1.26.10
 
-require go.viam.com/rdk v1.17.0
+require go.viam.com/rdk v1.18.0
 
 require (
 	cel.dev/expr v0.25.3 // indirect
@@ -195,7 +195,7 @@ require (
 	go.uber.org/goleak v1.3.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
-	go.viam.com/api v0.1.607 // indirect
+	go.viam.com/api v0.1.610 // indirect
 	go.viam.com/test v1.2.5 // indirect
 	go.viam.com/utils v0.17.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
